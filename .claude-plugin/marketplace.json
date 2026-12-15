@@ -1,0 +1,14 @@
+{
+  "name": "vouchlight",
+  "owner": { "name": "VouchLight", "url": "https://vouchlight.com" },
+  "description": "VouchLight plugins: audit, fix and verify SEO and AI-search readiness from your coding agent.",
+  "plugins": [
+    {
+      "name": "vouchlight",
+      "source": "./",
+      "description": "Audit a site, fix the code, recheck the changed pages.",
+      "category": "development",
+      "tags": ["seo", "ai-search", "audit"]
+    }
+  ]
+}

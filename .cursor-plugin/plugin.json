@@ -1,0 +1,11 @@
+{
+  "name": "vouchlight",
+  "description": "Audit a site for SEO and AI-search readiness, fix the code, then recheck the changed pages to prove the fix.",
+  "version": "1.0.0",
+  "author": { "name": "VouchLight", "url": "https://vouchlight.com" },
+  "homepage": "https://vouchlight.com/docs/agents",
+  "repository": "https://github.com/vouchlight/agent-plugins",
+  "license": "MIT",
+  "keywords": ["seo", "ai-search", "audit", "geo", "mcp"],
+  "logo": "assets/logo.svg"
+}

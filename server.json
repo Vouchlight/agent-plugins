@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vouchlight/vouchlight",
+  "title": "VouchLight",
+  "description": "SEO and AI-search audits: run scans, read ranked fixes, recheck pages after a change.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vouchlight.com/docs/agents",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://app.vouchlight.com/mcp" }
+  ]
+}

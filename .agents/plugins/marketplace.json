@@ -1,0 +1,12 @@
+{
+  "name": "vouchlight",
+  "interface": { "displayName": "VouchLight" },
+  "plugins": [
+    {
+      "name": "vouchlight",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}

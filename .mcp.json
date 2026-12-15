@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vouchlight": {
+      "type": "http",
+      "url": "https://app.vouchlight.com/mcp"
+    }
+  }
+}

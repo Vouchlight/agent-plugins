@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vouchlight",
+  "version": "1.0.0",
+  "description": "Audit a site for SEO and AI-search readiness, fix the code, then recheck the changed pages to prove the fix.",
+  "author": { "name": "VouchLight", "url": "https://vouchlight.com" },
+  "homepage": "https://vouchlight.com/docs/agents",
+  "repository": "https://github.com/vouchlight/agent-plugins",
+  "license": "MIT",
+  "keywords": ["seo", "ai-search", "audit", "geo", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "VouchLight",
+        "shortDescription": "SEO and AI-search audits",
+        "longDescription": "Run VouchLight audits on your sites, read ranked fixes with a clear done-when test, edit your code, then recheck the changed pages and compare scores.",
+        "developerName": "VouchLight",
+        "category": "Developer Tools",
+        "websiteURL": "https://vouchlight.com",
+        "privacyPolicyURL": "https://vouchlight.com/privacy",
+        "termsOfServiceURL": "https://vouchlight.com/terms",
+        "defaultPrompt": [
+          "Audit my site with VouchLight and fix what you can in this repo",
+          "Show my latest VouchLight scores and top fixes"
+        ],
+        "brandColor": "#F5B700",
+        "logo": "./assets/logo.svg",
+        "composerIcon": "./assets/logo.svg"
+      }
+    }
+  }
+}
