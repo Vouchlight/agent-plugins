@@ -1,8 +1,5 @@
-<!-- PLACEHOLDER LOGO: replace with the real VouchLight mark before any directory submission. -->
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="VouchLight placeholder logo">
-  <title>VouchLight (placeholder logo)</title>
-  <rect width="256" height="256" rx="48" fill="#111827"/>
-  <circle cx="128" cy="104" r="44" fill="#F5B700"/>
-  <rect x="108" y="156" width="40" height="36" rx="8" fill="#F5B700"/>
-  <text x="128" y="236" font-family="sans-serif" font-size="20" fill="#9CA3AF" text-anchor="middle">PLACEHOLDER</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" role="img" aria-label="VouchLight">
+  <title>VouchLight</title>
+  <path fill="#4c1d57" fill-rule="evenodd" d="M7 1H25L31 7V25L25 31H7L1 25V7ZM5.5 7.5H11L16 21L21 7.5H26.5L19 26H13Z"/>
+  <circle cx="16" cy="11.6" r="2.5" fill="#e2a52b"/>
 </svg>
